@@ -86,9 +86,11 @@ Or open `database/orders.db` in **DB Browser for SQLite** and paste any query fr
 ![Q11](screenshots/Q.11.png)
 
 **Q13: Revenue by product**
+
 ![Q13](screenshots/Q.13.png)
 
 **Q20: Products with average order value above 1,050 (HAVING)**
+
 ![Q20](screenshots/Q.20.png)
 
 **Q23: Percentage contribution of each product to revenue**
