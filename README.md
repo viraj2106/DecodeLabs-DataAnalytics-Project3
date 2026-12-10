@@ -76,3 +76,20 @@ Or open `database/orders.db` in **DB Browser for SQLite** and paste any query fr
 ## Notes
 - Dialect is SQLite. For MySQL replace `STRFTIME('%Y', Date)` with `YEAR(Date)` and `STRFTIME('%Y-%m', Date)` with `DATE_FORMAT(Date, '%Y-%m')`.
 - Full output for every query is in `results/query_results.md`.
+
+## Query screenshots
+
+**Q1: Preview the table**
+![Q1](screenshots/Q.1.png)
+
+**Q11: Overall business KPIs**
+![Q11](screenshots/Q.11.png)
+
+**Q13: Revenue by product**
+![Q13](screenshots/Q.13.png)
+
+**Q20: Products with average order value above 1,050 (HAVING)**
+![Q20](screenshots/Q.20.png)
+
+**Q23: Percentage contribution of each product to revenue**
+![Q23](screenshots/Q.23.png)
